@@ -104,7 +104,7 @@ moyenne en pas.
 python3 game.py -session 100 -visual off -load models/100000sess.json -dontlearn
 ```
 
-| Modèle | Sessions d'entraînement | Longueur moyenne | Longueur max | Parties ≥ 10 | Durée de vie moyenne |
+| Modèle | Parties d'évaluation | Longueur moyenne | Longueur max | Parties ≥ 10 | Durée de vie moyenne |
 |---|---|---|---|---|---|
 | `100000sess.json` | `100 parties` | `8.33` | `10` | `62/100` | `73.73` |
 
